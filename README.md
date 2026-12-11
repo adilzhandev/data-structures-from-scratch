@@ -87,10 +87,8 @@ structure is filled, so each CSV row shows only the cost of the workload.
 `feature/metrics`, `feature/array`, `feature/list`, `feature/heap` and the report on `docs/report`,
 each merged with `--no-ff`.
 
----
+## 👤 Author
 
-<div align="center">
+<img src="https://github.com/adilzhandev.png" width="40" align="left">
 
-**[Adilzhan Kuandykov](https://github.com/adilzhandev)** · SE-2526 · Astana IT University
-
-</div>
+**[Adilzhan Kuandykov](https://github.com/adilzhandev)** · Astana IT University
