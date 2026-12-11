@@ -10,7 +10,7 @@ Assignment 2 · *Design and Analysis of Algorithms* · Astana IT University
 ![Maven](https://img.shields.io/badge/Maven-build-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 ![JUnit](https://img.shields.io/badge/JUnit-5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
 
-![tests](https://img.shields.io/badge/tests-30-brightgreen?style=flat-square) ![report](https://img.shields.io/badge/report-included-red?style=flat-square&logo=readthedocs&logoColor=white) ![Last commit](https://img.shields.io/github/last-commit/adilzhandev/AITU-DAA-A2?style=flat-square) ![Code size](https://img.shields.io/github/languages/code-size/adilzhandev/AITU-DAA-A2?style=flat-square)
+![tests](https://img.shields.io/badge/tests-30-brightgreen?style=flat-square) ![report](https://img.shields.io/badge/report-included-red?style=flat-square&logo=readthedocs&logoColor=white) ![Last commit](https://img.shields.io/github/last-commit/adilzhandev/data-structures-from-scratch?style=flat-square) ![Code size](https://img.shields.io/github/languages/code-size/adilzhandev/data-structures-from-scratch?style=flat-square)
 
 [Requirements](#requirements) •
 [Build and test](#build-and-test) •
