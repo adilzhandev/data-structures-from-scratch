@@ -1,4 +1,27 @@
-# DAA Assignment 2 — Data Structures
+<div align="center">
+
+# 🧱 Data Structures from Scratch
+
+**DynamicArray, LinkedList and MinHeap with operation counters and a reproducible benchmark.**
+
+Assignment 2 · *Design and Analysis of Algorithms* · Astana IT University
+
+![Java](https://img.shields.io/badge/Java-17%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-build-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![JUnit](https://img.shields.io/badge/JUnit-5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+
+![tests](https://img.shields.io/badge/tests-30-brightgreen?style=flat-square) ![report](https://img.shields.io/badge/report-included-red?style=flat-square&logo=readthedocs&logoColor=white) ![Last commit](https://img.shields.io/github/last-commit/adilzhandev/AITU-DAA-A2?style=flat-square) ![Code size](https://img.shields.io/github/languages/code-size/adilzhandev/AITU-DAA-A2?style=flat-square)
+
+[Requirements](#requirements) •
+[Build and test](#build-and-test) •
+[Run the benchmark (one command)](#run-the-benchmark-one-command) •
+[Plots](#plots) •
+[Project layout](#project-layout) •
+[What is counted](#what-is-counted)
+
+</div>
+
+---
 
 In-memory workload engine: `DynamicArray`, `MyLinkedList` and `MinHeap` written from scratch
 (primitive `int` storage, no `java.util` collections inside the structures), with honest operation
@@ -63,3 +86,11 @@ structure is filled, so each CSV row shows only the cost of the workload.
 `main` contains only working code (tag `v1.0`); features were developed on
 `feature/metrics`, `feature/array`, `feature/list`, `feature/heap` and the report on `docs/report`,
 each merged with `--no-ff`.
+
+---
+
+<div align="center">
+
+**[Adilzhan Kuandykov](https://github.com/adilzhandev)** · SE-2526 · Astana IT University
+
+</div>
